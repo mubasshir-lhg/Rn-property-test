@@ -1,0 +1,1 @@
+export { default as PropertiesScreen } from './properties';
